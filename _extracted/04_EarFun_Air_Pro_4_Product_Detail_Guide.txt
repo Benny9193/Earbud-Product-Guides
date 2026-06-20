@@ -1,0 +1,51 @@
+﻿
+Budget Earbuds Under $100
+EarFun Air Pro 4+
+Product Detail Guide #4 | ~$79
+Quick Verdict
+EarFun Air Pro 4+ is a budget true wireless earbud option with the source details summarized below.
+Product Snapshot
+Approx. price
+~$79
+Driver
+Hybrid 10mm DD + FeatherBA balanced armature
+Bluetooth
+6.0
+Water Resistance
+IP55
+Battery
+~7hr (ANC on) / ~35hr total with case
+Wireless Charging
+Yes
+Codecs
+LDAC, aptX Lossless, LC3 (Auracast)
+Multipoint
+Yes
+ANC
+Adaptive hybrid
+Feature Breakdown
+Battery
+~7hr (ANC on) / ~35hr total with case  /  **Wireless Charging:** Yes
+Codecs
+LDAC, aptX Lossless, LC3 (Auracast)  /  **Multipoint:** Yes  /  **ANC:** Adaptive hybrid
+Recommended Buyer Profile
+Use this model when its highlighted strengths match your main priority in the snapshot above.
+Competitive Context
+The source positions this product within the broader under-$100 category. Use the comparison matrix in the master buying guide to compare it against other models on price, battery life, ANC, durability, and codec support.
+Pros and Cons
+Pros
+Cons
+Dual-driver system (10mm dynamic + ultra-compact balanced armature) improves treble clarity and instrument separation
+ANC is excellent for sub-$100 but does not reach Sony WF-1000XM6 or AirPods Pro tier
+Bluetooth 6.0 with refreshed internals; mic quality notably improved over the Air Pro 4
+Launched with firmware bugs and intermittent in-ear detection (mostly resolved via updates)
+Very lightweight at 5g per bud, IP55 dust/water resistance, comfortable for hours
+Oval nozzle limits third-party ear tip choice, particularly memory-foam tips
+Sound stays consistent whether ANC is on or off â€” uncommon at any price tier
+Default tuning is bass-forward and benefits from EQ adjustment
+Refined design over predecessor; includes AI translation feature and 50hr+ total battery
+TechRadar describes the feature set as overstuffed and confusing for casual users
+Buyer Takeaway
+Choose the EarFun Air Pro 4+ if that profile matches your top priority. The trade-offs to double-check before buying are battery expectations, ANC needs, codec compatibility with your phone, water-resistance rating, and whether wireless charging or multipoint matters to your daily use.
+Source Note
+Prepared from the provided Budget Earbuds Under $100 source material. Prices are approximate and may vary by retailer or promotion.

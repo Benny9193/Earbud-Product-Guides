@@ -1,0 +1,55 @@
+﻿
+Budget Earbuds Under $100
+Anker Soundcore Liberty 4 NC
+Product Detail Guide #2 | ~$79
+Quick Verdict
+Best fit: bass music lovers who want strong ANC and long battery without spending mid-range prices; students and commuters who need all-day endurance with wireless charging top-ups; Android users who want LDAC hi-res streaming on a budget; audio tinkerers who enjoy deep app customization.
+Product Snapshot
+Approx. price
+~$79
+Driver
+11mm dynamic
+Bluetooth
+5.3
+Water Resistance
+IPX4
+Battery
+8hr (ANC on) / 50hr total with case
+Wireless Charging
+Yes
+Codecs
+LDAC, AAC, SBC
+Multipoint
+Yes
+ANC
+Adaptive (up to 98.5% claimed)
+Sound Profile
+The Liberty 4 NC has a warm, bass-forward signature that leans into consumer tuning rather than neutrality. Low end up through 200Hz is significantly boosted - mid-bass thumps are heavy and punchy, sub-bass is full and controlled with genuine rumble on capable tracks. This gives the earbuds an engaging, immersive feel for pop, hip-hop, and electronic music. Lower mids are also elevated, which adds warmth but can feel slightly crowded on dense mixes. Upper mids and female vocals push forward with enough presence to balance the lows, though "S" sounds can veer into sibilance at higher volumes - a sensitivity worth noting. Highs have a warm underlining that avoids harshness. With HearID personalized EQ enabled, the default weaknesses tighten up considerably. The Soundcore app offers 22 EQ presets plus a manual 10-band EQ, 3D surround mode, and a Safe Volume monitor. LDAC on Android adds detail and soundstage width at the cost of some battery life.
+Feature Breakdown
+Battery
+8hr (ANC on) / 50hr total with case  /  **Wireless Charging:** Yes
+Codecs
+LDAC, AAC, SBC  /  **Multipoint:** Yes  /  **ANC:** Adaptive (up to 98.5% claimed)
+Best Use Cases
+bass music lovers who want strong ANC and long battery without spending mid-range prices; students and commuters who need all-day endurance with wireless charging top-ups; Android users who want LDAC hi-res streaming on a budget; audio tinkerers who enjoy deep app customization.
+Less Ideal For
+users sensitive to sibilance or who prefer a neutral/flat sound signature; heavy call users in windy or noisy environments; workout-heavy users who need a more secure fit or higher IP rating.
+Competitive Context
+Versus the Anker Soundcore Space A40 (~$55): the Liberty 4 NC is the stronger performer with more refined ANC, a slightly better driver, and Bluetooth 5.3 - worth the $20-$25 premium if ANC quality is your priority. Versus the Nothing Ear (a) (~$59): the Ear (a) is more neutrally tuned and has cleaner mids, but the Liberty 4 NC wins on ANC depth and total battery. Versus the Jabra Elite 4 (~$79): the Jabra has a more balanced default tuning, better call quality, and IP55 vs IPX4 - but no LDAC and less total battery. Versus the EarFun Air Pro 4+ (~$79): the Air Pro 4+ has better driver architecture (hybrid DD+BA) and aptX Lossless, but the Liberty 4 NC has stronger ANC and more total endurance.
+Pros and Cons
+Pros
+Cons
+Among the best ANC performance under $80
+Default tuning is heavily bass-boosted - not for neutral listeners
+50hr total case battery with wireless charging
+Sibilance can appear at higher volumes
+LDAC support for Android hi-res audio
+Case build quality feels plasticky
+22 EQ presets + manual EQ + HearID personalization
+Call quality in wind is below average
+Magnets in case keep buds firmly seated
+IPX4 only - no dust protection, no submersion
+Buyer Takeaway
+Choose the Anker Soundcore Liberty 4 NC if that profile matches your top priority. The trade-offs to double-check before buying are battery expectations, ANC needs, codec compatibility with your phone, water-resistance rating, and whether wireless charging or multipoint matters to your daily use.
+Source Note
+Prepared from the provided Budget Earbuds Under $100 source material. Prices are approximate and may vary by retailer or promotion.

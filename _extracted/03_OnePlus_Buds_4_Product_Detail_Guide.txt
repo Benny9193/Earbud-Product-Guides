@@ -1,0 +1,57 @@
+﻿
+Budget Earbuds Under $100
+OnePlus Buds 4
+Product Detail Guide #3 | ~$79
+Quick Verdict
+Best fit: Android users on OnePlus or other LHDC-compatible devices who want the best sound quality available under $80; listeners who enjoy a balanced-but-lively signature across hip-hop, pop, jazz, and rock; commuters and gym users who want IP55 protection and strong ANC without spending more.
+Product Snapshot
+Approx. price
+~$79
+Driver
+11mm woofer + 6mm flat diaphragm tweeter (dual driver, dual DAC)
+Bluetooth
+5.3
+Water Resistance
+IP55
+Battery
+7hr (ANC on) / ~28hr total with case
+Wireless Charging
+No
+Codecs
+LHDC 5.0 (Android), AAC (iOS)
+Multipoint
+Yes
+ANC
+Up to 55dB
+Sound Profile
+The OnePlus Buds 4 uses the same dual-driver architecture as the Buds Pro 3 - an 11mm woofer and 6mm flat-diaphragm tweeter, each driven by independent DACs - and the result shows. Bass is rich, punchy, and tight even at higher volumes, with meaningful sub-bass extension down to around 35Hz. The dual-driver split means low, mid, and high frequencies are processed independently, giving the sound a sense of separation and clarity that single-driver rivals at this price struggle to match. Mids are a standout: vocals sit naturally forward, neither cold nor overly warm, with good layering and intimacy across both male and female voices. Treble has controlled sparkle without crossing into harshness. The default tuning is consumer-friendly and bass-leaning - not neutral - but less aggressively bass-boosted than the Liberty 4 NC or Samsung Galaxy Buds 4. Switching to AAC on non-LHDC devices degrades quality noticeably, roughly equivalent to a 1.5-point drop in perceived fidelity. LHDC 5.0 delivers up to 24-bit/192kHz at up to 1Mbps. The OnePlus app provides Golden Sound personalized EQ (ear canal scan + three-minute hearing test), a 6-band manual EQ, and a BassWave dynamic bass slider.
+Feature Breakdown
+Battery
+7hr (ANC on) / ~28hr total with case  /  **Wireless Charging:** No
+Codecs
+LHDC 5.0 (Android), AAC (iOS)  /  **Multipoint:** Yes  /  **ANC:** Up to 55dB
+Best Use Cases
+Android users on OnePlus or other LHDC-compatible devices who want the best sound quality available under $80; listeners who enjoy a balanced-but-lively signature across hip-hop, pop, jazz, and rock; commuters and gym users who want IP55 protection and strong ANC without spending more.
+Less Ideal For
+iOS users (reduced to AAC with fewer features); users who prioritize maximum total battery or wireless charging; listeners who need best-in-class ANC depth over sound quality.
+Competitive Context
+Versus the Anker Soundcore Liberty 4 NC (~$79): the Liberty 4 NC has stronger, more refined ANC and more total battery (50hr vs 28hr); the Buds 4 wins on sound balance, driver architecture, and IP55 vs IPX4. Versus the EarFun Air Pro 4+ (~$79): the Air Pro 4+ has aptX Lossless and Bluetooth 6.0 with wireless charging; the Buds 4 has a stronger dual-DAC sound and IP55 protection. Versus the Nothing Ear (a) (~$59): the Buds 4 has meaningfully better drivers and deeper ANC; the Ear (a) is $20 cheaper with a more neutral tuning. Versus the CMF Buds 2 Plus (~$69): the CMF has deeper ANC (50dB) and longer total battery (61.5hr); the Buds 4 edges it on sound quality and build durability.
+Pros and Cons
+Pros
+Cons
+Dual-driver + dual-DAC architecture delivers class-leading sound quality at this price
+No wireless charging - notable at $79
+LHDC 5.0 at up to 24-bit/192kHz - best hi-res codec available under $80
+LHDC 5.0 compatibility is inconsistent on non-OnePlus Android devices
+55dB ANC is competitive with earbuds costing twice as much
+iOS users get AAC only with a significant drop in audio quality
+IP55 - strongest water and dust resistance among similarly priced rivals
+ANC, while rated 55dB, is less effective in real-world testing than that number suggests
+10-minute quick charge for a full case recharge
+Some reviewers find the default tuning bass-heavy and lower mids slightly muddy at high volume
+Golden Sound personalized EQ via app
+
+Buyer Takeaway
+Choose the OnePlus Buds 4 if that profile matches your top priority. The trade-offs to double-check before buying are battery expectations, ANC needs, codec compatibility with your phone, water-resistance rating, and whether wireless charging or multipoint matters to your daily use.
+Source Note
+Prepared from the provided Budget Earbuds Under $100 source material. Prices are approximate and may vary by retailer or promotion.

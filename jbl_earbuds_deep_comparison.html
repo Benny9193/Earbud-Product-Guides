@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JBL Earbuds Deep Comparison</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#0d0d0d;color:#f0f0f0;padding:20px;min-height:100vh}
+.hdr{background:linear-gradient(135deg,#e05c00,#ff8c38);border-radius:14px;padding:20px 24px;margin-bottom:20px;display:flex;align-items:center;gap:16px}
+.hdr-icon{font-size:36px}
+.hdr h1{font-size:22px;font-weight:800;color:#fff;letter-spacing:.5px}
+.hdr p{font-size:12px;color:rgba(255,255,255,.8);margin-top:3px}
+.tabs{display:flex;gap:6px;margin-bottom:18px;flex-wrap:wrap}
+.tab{padding:7px 16px;border-radius:20px;font-size:12px;font-weight:700;cursor:pointer;border:1.5px solid #333;background:#1a1a1a;color:#aaa;transition:.15s}
+.tab:hover{border-color:#e05c00;color:#e05c00}
+.tab.active{background:#e05c00;border-color:#e05c00;color:#fff}
+.panel{display:none}.panel.active{display:block}
+.bar-row{display:flex;align-items:center;gap:8px}
+.bar-bg{flex:1;height:7px;background:#222;border-radius:4px;min-width:60px}
+.bar-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,#e05c00,#ff8c38)}
+.tbl-wrap{overflow-x:auto;border-radius:12px;border:1px solid #222;margin-top:10px}
+table{width:100%;border-collapse:collapse;font-size:12px}
+thead tr{background:#1a1a1a}
+th{padding:10px 12px;font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:#888;font-weight:700;white-space:nowrap;border-bottom:2px solid #2a2a2a}
+td{padding:9px 12px;border-bottom:1px solid #1e1e1e;vertical-align:middle;line-height:1.4}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:#151515}
+.prod-name{font-weight:700;color:#fff;white-space:nowrap}
+.prod-sub{font-size:10px;color:#666;margin-top:1px}
+.badge{display:inline-block;padding:2px 8px;border-radius:10px;font-size:10px;font-weight:700;white-space:nowrap}
+.b-flagship{background:#2d2200;color:#FFD700;border:1px solid #FFD70060}
+.b-premium{background:#0d1f33;color:#4FC3F7;border:1px solid #4FC3F760}
+.b-mid{background:#0d2016;color:#81C784;border:1px solid #81C78460}
+.b-budget{background:#1e0d2d;color:#CE93D8;border:1px solid #CE93D860}
+.price-hi{color:#FFD700;font-weight:700}
+.price-md{color:#81C784;font-weight:700}
+.price-lo{color:#CE93D8;font-weight:700}
+.check{color:#4FC3F7}.cross{color:#333}
+.bar2{display:flex;align-items:center;gap:6px;font-size:11px;color:#aaa}
+.filterbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.filterbar label{font-size:11px;color:#888;font-weight:600;text-transform:uppercase}
+.filterbar select{background:#1a1a1a;border:1px solid #333;color:#ddd;border-radius:8px;padding:5px 10px;font-size:12px;cursor:pointer}
+.score-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.score-card{background:#1a1a1a;border-radius:12px;padding:16px;border:1px solid #2a2a2a;transition:.15s}
+.score-card:hover{border-color:#e05c00}
+.sc-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px}
+.sc-name{font-weight:700;font-size:14px;color:#fff}
+.sc-type{font-size:10px;color:#666;margin-top:2px;text-transform:uppercase}
+.sc-price{font-size:13px;font-weight:700;color:#e05c00}
+.metric{margin-bottom:7px}
+.metric-top{display:flex;justify-content:space-between;margin-bottom:3px}
+.metric-lbl{font-size:10px;color:#888;font-weight:600;text-transform:uppercase}
+.metric-val{font-size:10px;color:#ccc;font-weight:600}
+.mbar{height:5px;background:#222;border-radius:3px}
+.mfill{height:100%;border-radius:3px}
+.f1{background:linear-gradient(90deg,#FFD700,#FFA500)}
+.f2{background:linear-gradient(90deg,#4FC3F7,#0288D1)}
+.f3{background:linear-gradient(90deg,#81C784,#388E3C)}
+.f4{background:linear-gradient(90deg,#CE93D8,#7B1FA2)}
+.f5{background:linear-gradient(90deg,#e05c00,#ff8c38)}
+.sc-verdict{margin-top:10px;padding:7px 10px;background:#0f0f0f;border-left:3px solid #e05c00;border-radius:0 8px 8px 0;font-size:11px;color:#ff8c38;font-style:italic;line-height:1.4}
+.h2h-selects{display:flex;gap:10px;margin-bottom:16px;flex-wrap:wrap;align-items:center}
+.h2h-selects select{flex:1;background:#1a1a1a;border:1px solid #333;color:#ddd;border-radius:8px;padding:7px 10px;font-size:13px;min-width:140px}
+.h2h-selects span{color:#e05c00;font-weight:700;font-size:16px}
+.h2h-wrap{display:grid;grid-template-columns:1fr 80px 1fr;border-radius:12px;overflow:hidden;border:1px solid #2a2a2a}
+.h2h-col{padding:18px 14px}
+.hl{text-align:right}.hr{text-align:left}
+.h2h-mid{display:flex;flex-direction:column;align-items:center;background:#111;padding:18px 6px;gap:0}
+.h2h-name{font-size:15px;font-weight:800;color:#fff;line-height:1.2}
+.h2h-sub{font-size:10px;color:#666;margin-top:2px;text-transform:uppercase}
+.h2h-price{font-size:18px;font-weight:800;color:#e05c00;margin:8px 0 6px}
+.h2h-vs{font-size:20px;font-weight:900;color:#e05c00;margin:8px 0}
+.h2h-row{padding:8px 0;border-bottom:1px solid #1e1e1e;font-size:12px;line-height:1.4}
+.h2h-row:last-child{border-bottom:none}
+.h2h-lbl{font-size:10px;font-weight:700;text-transform:uppercase;color:#555;text-align:center;padding:8px 0;border-bottom:1px solid #1e1e1e}
+.h2h-lbl:last-child{border-bottom:none}
+.win{color:#81C784;font-weight:700}.lose{color:#555}.tie{color:#888}
+.h2h-overall{text-align:center;margin-bottom:12px;font-size:13px;color:#e05c00;font-weight:700;padding:8px;background:#1a1a1a;border-radius:8px}
+.tree-box{max-width:540px;margin:0 auto}
+.q-card{background:#1a1a1a;border-radius:12px;padding:18px;border:1px solid #2a2a2a}
+.q-step{font-size:10px;color:#e05c00;font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
+.q-card h3{font-size:14px;font-weight:700;color:#fff;margin-bottom:12px}
+.opt-btn{display:block;width:100%;text-align:left;padding:10px 14px;background:#111;border:1.5px solid #2a2a2a;border-radius:8px;color:#ccc;font-size:12px;cursor:pointer;margin-bottom:6px;transition:.15s;font-family:inherit}
+.opt-btn:hover{border-color:#e05c00;color:#fff;background:#1f1f1f}
+.opt-btn:last-of-type{margin-bottom:0}
+.r-card{background:linear-gradient(135deg,#1e0e00,#2a1500);border:2px solid #e05c00;border-radius:14px;padding:22px;text-align:center}
+.r-name{font-size:22px;font-weight:800;color:#fff;margin-bottom:4px}
+.r-price{font-size:16px;font-weight:700;color:#e05c00;margin-bottom:10px}
+.r-why{font-size:12px;color:#ccc;line-height:1.6;margin-bottom:12px}
+.r-runner{font-size:11px;color:#888;padding:8px;background:#1a1a1a;border-radius:8px}
+.restart{margin-top:14px;padding:9px 22px;background:#e05c00;border:none;border-radius:8px;color:#fff;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit}
+.restart:hover{background:#ff7722}
+.back-btn{font-size:11px;color:#666;background:none;border:none;cursor:pointer;font-family:inherit;margin-top:10px;display:block}
+.back-btn:hover{color:#aaa}
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <div class="hdr-icon">🎧</div>
+  <div>
+    <h1>JBL Earbuds — Deep Comparison</h1>
+    <p>8 models · Full specs · 2023–2025 lineup</p>
+  </div>
+</div>
+
+<div class="tabs">
+  <div class="tab active" onclick="showTab('compare',this)">📊 Spec Table</div>
+  <div class="tab" onclick="showTab('scorecards',this)">🃏 Score Cards</div>
+  <div class="tab" onclick="showTab('h2h',this)">⚔️ Head-to-Head</div>
+  <div class="tab" onclick="showTab('picker',this)">🎯 Help Me Choose</div>
+</div>
+
+<!-- TAB 1 -->
+<div id="tab-compare" class="panel active">
+  <div class="filterbar">
+    <label>Tier:</label>
+    <select onchange="filterRows(this.value)">
+      <option value="">All</option>
+      <option value="flagship">Flagship</option>
+      <option value="premium">Premium</option>
+      <option value="mid">Mid-Range</option>
+      <option value="budget">Budget</option>
+    </select>
+    <label>Sort:</label>
+    <select onchange="sortRows(this.value)">
+      <option value="price">Price (low→high)</option>
+      <option value="battery">Battery (high→low)</option>
+      <option value="anc">ANC Level (high→low)</option>
+    </select>
+  </div>
+  <div class="tbl-wrap"><table>
+    <thead><tr>
+      <th>Product</th><th>Tier</th><th>Price</th><th>ANC</th>
+      <th>Battery</th><th>IP</th><th>Fit</th><th>Mics</th>
+      <th>Spatial</th><th>Smart Case</th><th>Year</th><th>Verdict</th>
+    </tr></thead>
+    <tbody id="tbody"></tbody>
+  </table></div>
+</div>
+
+<!-- TAB 2 -->
+<div id="tab-scorecards" class="panel">
+  <div class="score-grid" id="score-grid"></div>
+</div>
+
+<!-- TAB 3 -->
+<div id="tab-h2h" class="panel">
+  <div class="h2h-selects">
+    <select id="sel-l" onchange="renderH2H()"></select>
+    <span>VS</span>
+    <select id="sel-r" onchange="renderH2H()"></select>
+  </div>
+  <div id="h2h-out"></div>
+</div>
+
+<!-- TAB 4 -->
+<div id="tab-picker" class="panel">
+  <div class="tree-box" id="picker-out"></div>
+</div>
+
+<script>
+const D=[
+  {name:'JBL Tour Pro 3',tier:'flagship',series:'Tour',price:'$299–$330',pn:315,year:'2024',anc:'True Adaptive ANC 2.0',al:5,bat:'44 hrs',bn:44,ip:'IP55',iip:55,bt:'5.3 + LE Audio',fit:'Closed-stick',mics:'Multi',spatial:true,scase:true,extras:['Dual drivers','Smart case transmitter','Spatial 360','Auracast'],bestFor:'Travel, flights, premium listeners',verdict:'Flagship pick'},
+  {name:'JBL Live Beam 3',tier:'premium',series:'Live',price:'$150–$230',pn:190,year:'2024',anc:'True Adaptive ANC',al:4,bat:'48 hrs',bn:48,ip:'IP55',iip:55,bt:'5.3',fit:'Closed-stick',mics:'6',spatial:true,scase:true,extras:['Smart Charging Case','Spatial Sound','6 mics'],bestFor:'Premium features without flagship price',verdict:'Best balance of features & cost'},
+  {name:'JBL Live Buds 3',tier:'premium',series:'Live',price:'$150–$230',pn:190,year:'2024',anc:'True Adaptive ANC',al:4,bat:'48 hrs',bn:48,ip:'IP55',iip:55,bt:'5.3',fit:'Bud (no stem)',mics:'Multi',spatial:false,scase:true,extras:['Smart Charging Case','Compact bud fit'],bestFor:'Users who dislike stems',verdict:'Alternative to Live Beam 3'},
+  {name:'JBL Live Flex 3',tier:'premium',series:'Live',price:'$150–$230',pn:190,year:'2024',anc:'Adaptive ANC',al:3,bat:'50 hrs',bn:50,ip:'IP54',iip:54,bt:'5.3',fit:'Open-stick',mics:'Multi',spatial:false,scase:true,extras:['Smart Charging Case','Open-stick design'],bestFor:'Less ear sealing / awareness outdoors',verdict:'Only if open fit is priority'},
+  {name:'JBL Tune Buds 2',tier:'mid',series:'Tune',price:'$109.95',pn:110,year:'2025',anc:'Adaptive ANC',al:3,bat:'48 hrs',bn:48,ip:'IP54',iip:54,bt:'5.3',fit:'Bud (no stem)',mics:'6',spatial:true,scase:false,extras:['JBL Pure Bass','Spatial Sound','6 mics'],bestFor:'Budget ANC, daily use, commuting',verdict:'Best value earbud pick'},
+  {name:'JBL Tune Beam 2',tier:'mid',series:'Tune',price:'$109.95',pn:110,year:'2025',anc:'Adaptive ANC',al:3,bat:'48 hrs',bn:48,ip:'IP54',iip:54,bt:'5.3',fit:'Closed-stick',mics:'6',spatial:false,scase:false,extras:['Closed-stick design','6 mics'],bestFor:'Calls, commuting, value ANC',verdict:'Choose over Buds 2 if you prefer stem fit'},
+  {name:'JBL Tune Buds',tier:'budget',series:'Tune',price:'~$99.95',pn:100,year:'2023',anc:'ANC + Ambient Aware',al:2,bat:'48 hrs',bn:48,ip:'IP54',iip:54,bt:'5.3',fit:'Bud (no stem)',mics:'Standard',spatial:false,scase:false,extras:['JBL Pure Bass','Compact case'],bestFor:'Older budget option / sale hunting',verdict:'Good only if cheaper than Buds 2'},
+  {name:'JBL Vibe Beam 2',tier:'budget',series:'Vibe',price:'$65 / ~$40 sale',pn:55,year:'2025',anc:'ANC + Smart Ambient',al:2,bat:'40 hrs',bn:40,ip:'IP54',iip:54,bt:'5.3',fit:'Closed-stick',mics:'Standard',spatial:false,scase:false,extras:['Pure Bass','Simple feature set'],bestFor:'Lowest-cost JBL ANC',verdict:'Budget pick when under $50'},
+];
+
+const tierBadge=t=>{const m={flagship:['b-flagship','★ Flagship'],premium:['b-premium','◆ Premium'],mid:['b-mid','● Mid-Range'],budget:['b-budget','◌ Budget']};return`<span class="badge ${m[t][0]}">${m[t][1]}</span>`;};
+const pCls=n=>n>=250?'price-hi':n>=120?'price-md':'price-lo';
+const bool=v=>v?'<span class="check">✓</span>':'<span class="cross">–</span>';
+const bBar=(v,mx)=>`<div class="bar2"><div class="bar-bg"><div class="bar-fill" style="width:${Math.round(v/mx*100)}%"></div></div>${v}</div>`;
+
+let cur=[...D];
+function rows(data){
+  return data.map(e=>`<tr>
+    <td><div class="prod-name">${e.name}</div><div class="prod-sub">${e.series} Series</div></td>
+    <td>${tierBadge(e.tier)}</td>
+    <td class="${pCls(e.pn)}" style="white-space:nowrap">${e.price}</td>
+    <td style="color:#ccc;font-size:11px;white-space:nowrap">${e.anc}</td>
+    <td>${bBar(e.bn,52)}</td>
+    <td style="white-space:nowrap">${e.ip}</td>
+    <td style="color:#ccc;font-size:11px">${e.fit}</td>
+    <td style="text-align:center;color:#aaa">${e.mics}</td>
+    <td style="text-align:center">${bool(e.spatial)}</td>
+    <td style="text-align:center">${bool(e.scase)}</td>
+    <td style="color:#666">${e.year}</td>
+    <td style="color:#e05c00;font-size:11px;font-style:italic">${e.verdict}</td>
+  </tr>`).join('');
+}
+function filterRows(t){cur=t?D.filter(e=>e.tier===t):[...D];document.getElementById('tbody').innerHTML=rows(cur);}
+function sortRows(s){
+  if(s==='price')cur.sort((a,b)=>a.pn-b.pn);
+  if(s==='battery')cur.sort((a,b)=>b.bn-a.bn);
+  if(s==='anc')cur.sort((a,b)=>b.al-a.al);
+  document.getElementById('tbody').innerHTML=rows(cur);
+}
+document.getElementById('tbody').innerHTML=rows(cur);
+
+// Score Cards
+const aMap={5:100,4:80,3:60,2:40};
+function mBar(cls,pct,lbl,val){return`<div class="metric"><div class="metric-top"><span class="metric-lbl">${lbl}</span><span class="metric-val">${val}</span></div><div class="mbar"><div class="mfill ${cls}" style="width:${pct}%"></div></div></div>`;}
+document.getElementById('score-grid').innerHTML=D.map(e=>`
+  <div class="score-card">
+    <div class="sc-head"><div><div class="sc-name">${e.name}</div><div class="sc-type">${e.fit}</div></div><div><div class="sc-price">${e.price}</div>${tierBadge(e.tier)}</div></div>
+    ${mBar('f1',Math.max(5,100-e.pn/3.2),'Value for Money',e.price)}
+    ${mBar('f2',aMap[e.al]||40,'ANC Level',e.anc)}
+    ${mBar('f3',e.bn/52*100,'Battery Life',e.bat)}
+    ${mBar('f4',e.iip===55?100:70,'Water Resistance',e.ip)}
+    ${mBar('f5',e.extras.length/5*100,'Extra Features',e.extras.length+' features')}
+    <div class="sc-verdict">${e.verdict}</div>
+  </div>`).join('');
+
+// H2H selects
+const opts=D.map((e,i)=>`<option value="${i}">${e.name}</option>`).join('');
+document.getElementById('sel-l').innerHTML=opts;
+document.getElementById('sel-r').innerHTML=opts;
+document.getElementById('sel-r').value='1';
+const labels=['Price','ANC Level','Battery','IP Rating','Spatial Sound','Smart Case','Fit Style','Year'];
+function renderH2H(){
+  const li=+document.getElementById('sel-l').value,ri=+document.getElementById('sel-r').value;
+  if(li===ri){document.getElementById('h2h-out').innerHTML='<p style="color:#888;padding:14px">Select two different models.</p>';return;}
+  const a=D[li],b=D[ri];
+  const comps=[
+    {la:a.price,lb:b.price,win:a.pn<b.pn?'l':b.pn<a.pn?'r':'t'},
+    {la:a.anc,lb:b.anc,win:a.al>b.al?'l':b.al>a.al?'r':'t'},
+    {la:a.bat,lb:b.bat,win:a.bn>b.bn?'l':b.bn>a.bn?'r':'t'},
+    {la:a.ip,lb:b.ip,win:a.iip>b.iip?'l':b.iip>a.iip?'r':'t'},
+    {la:a.spatial?'Yes':'No',lb:b.spatial?'Yes':'No',win:a.spatial&&!b.spatial?'l':b.spatial&&!a.spatial?'r':'t'},
+    {la:a.scase?'Yes':'No',lb:b.scase?'Yes':'No',win:a.scase&&!b.scase?'l':b.scase&&!a.scase?'r':'t'},
+    {la:a.fit,lb:b.fit,win:'t'},
+    {la:a.year,lb:b.year,win:a.year>b.year?'l':b.year>a.year?'r':'t'},
+  ];
+  let lw=comps.filter(c=>c.win==='l').length,rw=comps.filter(c=>c.win==='r').length;
+  const ov=lw>rw?`${a.name} wins (${lw}–${rw})`:rw>lw?`${b.name} wins (${rw}–${lw})`:`Draw (${lw}–${rw})`;
+  const wCls=(c,side)=>c.win===side?'win':c.win==='t'?'tie':'lose';
+  document.getElementById('h2h-out').innerHTML=`
+    <div class="h2h-overall">${ov}</div>
+    <div class="h2h-wrap">
+      <div class="h2h-col hl">
+        <div class="h2h-name">${a.name}</div><div class="h2h-sub">${a.series} · ${a.year}</div>
+        <div class="h2h-price">${a.price}</div>${tierBadge(a.tier)}
+        ${comps.map(c=>`<div class="h2h-row ${wCls(c,'l')}">${c.la}</div>`).join('')}
+      </div>
+      <div class="h2h-mid">
+        <div class="h2h-vs">VS</div>
+        ${labels.map(l=>`<div class="h2h-lbl">${l}</div>`).join('')}
+      </div>
+      <div class="h2h-col hr">
+        <div class="h2h-name">${b.name}</div><div class="h2h-sub">${b.series} · ${b.year}</div>
+        <div class="h2h-price">${b.price}</div>${tierBadge(b.tier)}
+        ${comps.map(c=>`<div class="h2h-row ${wCls(c,'r')}">${c.lb}</div>`).join('')}
+      </div>
+    </div>`;
+}
+renderH2H();
+
+// Picker
+const tree=[
+  {id:'q1',q:"What's your budget?",opts:[
+    {t:'Under $60 — cheapest ANC possible',n:'r-vibe'},
+    {t:'$100–$115 — value-focused',n:'q2'},
+    {t:'$150–$230 — mid-premium range',n:'q3'},
+    {t:'$299+ — best of the best',n:'r-tourpro'},
+  ]},
+  {id:'q2',q:'At $100–$115, what matters most?',opts:[
+    {t:'Bud-style fit (no stem) + Spatial Sound',n:'r-tb2'},
+    {t:'Stem / stick style — I prefer that look',n:'r-tbeam2'},
+    {t:'I\'ll hunt for the older Tune Buds on sale',n:'r-tbuds'},
+  ]},
+  {id:'q3',q:'Premium range — preferred fit?',opts:[
+    {t:'Stem / stick style',n:'r-lbeam3'},
+    {t:'Compact bud, no stem',n:'r-lbuds3'},
+    {t:'Open / semi-open — less isolation',n:'r-lflex3'},
+  ]},
+];
+const res={
+  'r-vibe':{name:'JBL Vibe Beam 2',price:'$65 / ~$40 on sale',why:'Most affordable JBL with ANC. Simple but effective, especially when on sale under $50.',runner:'JBL Tune Buds 2 if you can stretch to $110'},
+  'r-tb2':{name:'JBL Tune Buds 2',price:'$109.95',why:'Top value pick in 2025. Bud-style fit, 48 hrs battery, Adaptive ANC, Spatial Sound, and 6 mics.',runner:'JBL Tune Beam 2 — same price, stem fit instead'},
+  'r-tbeam2':{name:'JBL Tune Beam 2',price:'$109.95',why:'Same specs as Tune Buds 2 but with a closed-stick (stem) design — great for calls and commuting.',runner:'JBL Tune Buds 2 for the bud-style version'},
+  'r-tbuds':{name:'JBL Tune Buds (2023)',price:'~$99.95',why:'Only worth buying if meaningfully cheaper than the Tune Buds 2. Otherwise step up to the newer model.',runner:'JBL Tune Buds 2 — the better buy in most cases'},
+  'r-tourpro':{name:'JBL Tour Pro 3',price:'$299–$330',why:"JBL's flagship: True Adaptive ANC 2.0, dual drivers, smart case that doubles as a wireless audio transmitter, Spatial 360 head tracking, and Auracast.",runner:'JBL Live Beam 3 for a significantly lower price'},
+  'r-lbeam3':{name:'JBL Live Beam 3',price:'$150–$230',why:'Best all-rounder in the premium tier. Smart Charging Case, True Adaptive ANC, IP55, 48 hrs, 6 mics, Spatial Sound.',runner:'JBL Tour Pro 3 if budget is no concern'},
+  'r-lbuds3':{name:'JBL Live Buds 3',price:'$150–$230',why:'Shares the same smart case and ANC tech as the Live Beam 3 but in a compact, stem-free bud form factor.',runner:'JBL Live Beam 3 for the stem version'},
+  'r-lflex3':{name:'JBL Live Flex 3',price:'$150–$230',why:'Open-stick design lets in ambient sound — ideal for outdoor runs or when you need situational awareness. Longest battery of the three at ~50 hrs.',runner:'JBL Live Beam 3 if you want full ANC seal'},
+};
+let hist=[];
+function renderPicker(id){
+  const el=document.getElementById('picker-out');
+  if(id.startsWith('r-')){
+    const r=res[id];
+    el.innerHTML=`<div class="r-card">
+      <div style="font-size:11px;color:#e05c00;font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px">🎯 Recommendation</div>
+      <div class="r-name">${r.name}</div>
+      <div class="r-price">${r.price}</div>
+      <div class="r-why">${r.why}</div>
+      <div class="r-runner"><strong>Runner-up:</strong> ${r.runner}</div>
+      <button class="restart" onclick="startPicker()">← Start over</button>
+    </div>`;return;
+  }
+  const node=tree.find(n=>n.id===id);
+  el.innerHTML=`<div class="q-card">
+    <div class="q-step">Step ${hist.length+1} of 2</div>
+    <h3>${node.q}</h3>
+    ${node.opts.map(o=>`<button class="opt-btn" onclick="pick('${id}','${o.n}')">${o.t}</button>`).join('')}
+    ${hist.length>0?`<button class="back-btn" onclick="goBack()">← Go back</button>`:''}
+  </div>`;
+}
+function pick(from,to){hist.push(from);renderPicker(to);}
+function goBack(){renderPicker(hist.pop());}
+function startPicker(){hist=[];renderPicker('q1');}
+startPicker();
+
+function showTab(name,el){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('tab-'+name).classList.add('active');
+}
+</script>
+</body>
+</html>
